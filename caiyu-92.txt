@@ -1,5 +1,5 @@
-姓名：caiyu
-完整学号：20241113492
-班级：网工2024A1
-专业：网络工程
-年级：2026
+name:caiyu
+stu_id:20241113492
+class:2024wanggongA1
+major:wangluogongcheng
+year:2026
